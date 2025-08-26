@@ -1,0 +1,15 @@
+[2025-08-24 17:12:54] Executed add_item_by_id
+[2025-08-24 17:14:31] Executed add_item_by_id
+[2025-08-25 12:49:11] Executed add_item_by_id
+[2025-08-25 13:11:07] Executed add_item_by_id
+[2025-08-26 19:34:23] Executed add_item_by_id
+[2025-08-26 19:36:00] Executed add_item_by_id
+[2025-08-26 19:36:00] Invalid product ID attempt: 1
+[2025-08-26 19:36:00] Executed add_item_by_id
+[2025-08-26 19:36:00] Added item: Mouse (x3) - Total: 120
+[2025-08-26 19:36:00] Executed add_item_by_id
+[2025-08-26 19:36:00] Invalid product ID attempt: 99
+[2025-08-26 19:36:00] Executed set_discount
+[2025-08-26 19:36:00] Discount set to 10%
+[2025-08-26 19:36:00] Executed calculate_total
+[2025-08-26 19:36:00] Calculated total with discount: 108.0
